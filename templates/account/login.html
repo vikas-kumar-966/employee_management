@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+Login | Employee Management System
+{% endblock %}
+
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/login.css' %}">
+{% endblock %}
+
+
+{% block content %}
+
+<div class="login-container">
+
+    <div class="login-box">
+
+        <h2>Employee Login</h2>
+
+        <form method="POST">
+
+            {% csrf_token %}
+
+            <div class="input-group">
+                <label>Username</label>
+                <input 
+                    type="text" 
+                    name="username" 
+                    placeholder="Enter username"
+                    required
+                >
+            </div>
+
+
+            <div class="input-group">
+
+                <label>Password</label>
+
+                <input 
+                    type="password" 
+                    name="password"
+                    placeholder="Enter password"
+                    required
+                >
+
+            </div>
+
+
+            <button type="submit">
+                Login
+            </button>
+
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}
