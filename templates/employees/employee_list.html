@@ -1,0 +1,161 @@
+{% extends 'base.html' %}
+{% load static %}
+
+
+{% block title %}
+Employee List
+{% endblock %}
+
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/employee_list.css' %}">
+{% endblock %}
+
+
+
+{% block content %}
+
+
+<div class="employee-list-container">
+
+
+    <div class="list-header">
+
+        <h2>Employee List</h2>
+
+
+        <a href="{% url 'add_employee' %}" class="add-btn">
+            + Add Employee
+        </a>
+
+
+    </div>
+
+
+
+    <div class="table-card">
+
+
+        <table>
+
+
+            <thead>
+
+                <tr>
+
+                    <th>Employee ID</th>
+
+                    <th>Name</th>
+
+                    <th>Email</th>
+
+                    <th>Department</th>
+
+                    <th>Designation</th>
+
+                    <th>Status</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+
+
+            <tbody>
+
+
+            {% for employee in employees %}
+
+
+                <tr>
+
+
+                    <td>
+                        {{ employee.employee_id }}
+                    </td>
+
+
+                    <td>
+                        {{ employee.user.get_full_name }}
+                    </td>
+
+
+                    <td>
+                        {{ employee.user.email }}
+                    </td>
+
+
+                    <td>
+                        {{ employee.department }}
+                    </td>
+
+
+                    <td>
+                        {{ employee.designation }}
+                    </td>
+
+
+                    <td>
+
+                        <span class="status">
+
+                            {{ employee.status }}
+
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a href="#" class="edit-btn">
+                            Edit
+                        </a>
+
+
+                        <a href="#" class="delete-btn">
+                            Delete
+                        </a>
+
+
+                    </td>
+
+
+                </tr>
+
+
+
+            {% empty %}
+
+
+                <tr>
+
+                    <td colspan="7">
+
+                        No Employee Found
+
+                    </td>
+
+                </tr>
+
+
+            {% endfor %}
+
+
+
+            </tbody>
+
+
+        </table>
+
+
+    </div>
+
+
+</div>
+
+
+
+{% endblock %}

@@ -1,0 +1,185 @@
+.employee-list-container{
+
+    width:90%;
+    margin:40px auto;
+
+}
+
+
+
+.list-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.list-header h2{
+
+    color:#1e293b;
+
+}
+
+
+
+.add-btn{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:12px 20px;
+
+    border-radius:6px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+
+
+.add-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+
+.table-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:10px;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,0.08);
+
+    overflow-x:auto;
+
+}
+
+
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+
+
+thead{
+
+    background:#1e293b;
+
+    color:white;
+
+}
+
+
+
+th{
+
+    padding:14px;
+
+    text-align:left;
+
+}
+
+
+
+td{
+
+    padding:14px;
+
+    border-bottom:1px solid #e2e8f0;
+
+}
+
+
+
+tbody tr:hover{
+
+    background:#f8fafc;
+
+}
+
+
+
+.status{
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    background:#dcfce7;
+
+    color:#166534;
+
+    font-size:14px;
+
+}
+
+
+
+.edit-btn{
+
+    text-decoration:none;
+
+    background:#facc15;
+
+    color:black;
+
+    padding:6px 12px;
+
+    border-radius:5px;
+
+    margin-right:5px;
+
+}
+
+
+
+.delete-btn{
+
+    text-decoration:none;
+
+    background:#ef4444;
+
+    color:white;
+
+    padding:6px 12px;
+
+    border-radius:5px;
+
+}
+
+
+
+@media(max-width:768px){
+
+
+    .list-header{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+
+}
